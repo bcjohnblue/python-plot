@@ -1,29 +1,20 @@
-# Python Plot Project
+# Python Plot Project（已停用）
 
-A Python 3 plotting project to show visualizations for my blog articles.
+**這個 repo 已經停用，不再更新。所有內容已搬到 [bcjohnblue/blog](https://github.com/bcjohnblue/blog) 的 [`plots/`](https://github.com/bcjohnblue/blog/tree/main/plots) 資料夾。**
 
-## 📦 Installation & Setup
+## 為什麼搬走
 
-### 1. Clone the repository
+這裡的程式是用來畫 [bcjohn's blog](https://blog.bcjohn.com) 文章中的圖片。原本文章和畫圖程式分在兩個 repo，改一張圖要在兩邊各改一次，再手動把圖複製過去。合併之後，文章、圖片和畫圖程式可以在同一個 repo、同一個 PR 裡一起修改。
 
-```bash
-git clone <repository-url>
-cd python-plot
-```
+## 搬到哪裡
 
-### 2. Create virtual environment
+目錄結構沒有變，只是整個放進 `plots/` 底下，commit 歷史也一併保留：
 
-```bash
-python3 -m venv venv
-source venv/bin/activate  # macOS/Linux
-```
+| 這個 repo 的路徑 | 新的位置 |
+| :-- | :-- |
+| `2025/07/gradient/adam-bgd.py` | [`blog/plots/2025/07/gradient/adam-bgd.py`](https://github.com/bcjohnblue/blog/blob/main/plots/2025/07/gradient/adam-bgd.py) |
+| `<年>/<月>/<主題>/<檔名>.py` | `blog/plots/<年>/<月>/<主題>/<檔名>.py` |
 
-### 3. Install dependencies
+也就是把網址中的 `python-plot/blob/main/` 換成 `blog/blob/main/plots/`。
 
-```bash
-pip3 install -r requirements.txt
-```
-
----
-
-**Note**: Make sure to activate the virtual environment and install all dependencies before running any scripts.
+安裝與執行方式請看新位置的 [plots/README.md](https://github.com/bcjohnblue/blog/blob/main/plots/README.md)。
